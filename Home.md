@@ -1,6 +1,6 @@
 # Welcome to the intro-neuro-ai wiki!
 
-### **Check out the [FAQ](https://github.com/interactive-intelligence/intro-neuro-ai-website/wiki/FAQ) if you want to know how to use this repo!**
+### **Check out the [FAQ](https://github.com/interactive-intelligence/intro-neuro-ai-website/wiki/FAQ) if you want to know how to use this repo/contribute!**
 
 ## Content Overview:
 - ML
