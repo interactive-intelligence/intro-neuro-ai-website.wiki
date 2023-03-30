@@ -16,7 +16,7 @@ Feel free to clone, copy, or do whatever you want to get this repo into a team o
 
 ## How can I contribute?
 
-If you wish to make your own unit or customize the appearance of any of the resources provided, please feel free to make a branch and make any changes you like (just so long as proper attributions are made to i2). If you believe this unit is important enough to be added to the megadoc, then please submit a pull request. We would love to have your knowledge added to the Megadoc, it just has to be formatted properly and I can walk you through that process if you need help!
+If you wish to make your own unit or customize the appearance of any of the resources provided, **please feel free to make a branch and make any changes you like (just so long as proper attributions are made to i2).** If you believe this unit is important enough to be added to the megadoc, then **please submit a pull request.** We would love to have your knowledge added to the Megadoc, it just has to be formatted properly and I can walk you through that process if you need help!
 
 ## Who can I reach out to for help with other things?
 
